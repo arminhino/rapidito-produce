@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Rapidito Produce</title>
+<meta name="description" content="Request pricing or set up a standing delivery account with Rapidito Produce, serving the Rio Grande Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .page-hero{padding:170px 0 50px}
+  .page-hero h1{font-size:clamp(34px,4.8vw,54px);max-width:16ch}
+  .page-hero p{font-size:17px;max-width:50ch;margin-top:16px}
+
+  section{padding:50px 0 100px}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
+
+  .info-list{display:flex;flex-direction:column;gap:2px}
+  .info-item{display:flex;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+  .info-item:last-child{border-bottom:1px solid var(--line)}
+  .info-icon{width:44px;height:44px;border-radius:14px;background:var(--sage);display:grid;place-items:center;flex-shrink:0;font-size:18px}
+  .info-item h4{font-size:15px;margin-bottom:4px}
+  .info-item p, .info-item a{font-size:14.5px;color:var(--ink-soft)}
+  .info-item a:hover{color:var(--tomato)}
+
+  form{display:flex;flex-direction:column;gap:16px}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:6px;display:block}
+  input, textarea, select{
+    width:100%;font-family:"DM Sans",sans-serif;font-size:15px;color:var(--ink);
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 16px;
+    transition:border-color .25s var(--ease), box-shadow .25s var(--ease);
+  }
+  input:focus, textarea:focus, select:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 3px rgba(38,51,31,.12)}
+  textarea{resize:vertical;min-height:120px}
+  .form-note{font-size:13px;color:var(--ink-soft);margin-top:-4px}
+
+  @media(max-width:860px){
+    .contact-grid{grid-template-columns:1fr}
+    .field-row{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="strip">Order by noon for <strong>same-day delivery</strong> across the Rio Grande Valley</div>
+<div class="nav-wrap">
+  <nav>
+    <a href="index.html" class="brand"><span class="brand-mark">R</span>Rapidito Produce</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get Pricing</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </nav>
+</div>
+
+<header class="page-hero container">
+  <div class="eyebrow reveal">Get In Touch</div>
+  <h1 class="reveal">Tell us what you're stocking — we'll send pricing within a day.</h1>
+  <p class="reveal">Fastest response is a call or text. The form works too if you're not near your phone.</p>
+</header>
+
+<section class="container">
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="info-list">
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div><h4>Call or text</h4><a href="tel:9565550123">(956) 555-0123</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">✉️</div>
+          <div><h4>Email</h4><a href="mailto:orders@rapiditoproduce.com">orders@rapiditoproduce.com</a></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🕐</div>
+          <div><h4>Order hours</h4><p>Mon–Sat, 7AM–6PM · Order by noon for same-day delivery</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div><h4>Delivery area</h4><p>McAllen, Edinburg, Mission, Pharr, Brownsville, Harlingen &amp; surrounding areas within ~50 miles</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="bezel">
+        <div class="bezel-inner">
+          <form action="mailto:orders@rapiditoproduce.com" method="get" enctype="text/plain">
+            <div class="field-row">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+              </div>
+              <div>
+                <label for="business">Business</label>
+                <input id="business" name="business" type="text" placeholder="Restaurant / store name">
+              </div>
+            </div>
+            <div class="field-row">
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="(956) 555-0123" required>
+              </div>
+              <div>
+                <label for="zip">Zip code</label>
+                <input id="zip" name="zip" type="text" placeholder="78501">
+              </div>
+            </div>
+            <div>
+              <label for="message">What do you need?</label>
+              <textarea id="message" name="message" placeholder="Tell us what produce you order regularly and how often."></textarea>
+            </div>
+            <p class="form-note">This opens your email app with the details filled in — nothing is sent silently.</p>
+            <button type="submit" class="btn btn-primary" style="justify-content:center;margin-top:6px">Send Request <span class="btn-icon">→</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">R</span>Rapidito Produce</a>
+        <p>Fresh produce sourced and delivered across the Rio Grande Valley, same day.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Coverage</h4>
+        <ul>
+          <li><a href="about.html">McAllen &amp; Edinburg</a></li>
+          <li><a href="about.html">Mission &amp; Pharr</a></li>
+          <li><a href="about.html">Brownsville &amp; Harlingen</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:9565550123">(956) 555-0123</a></li>
+          <li><a href="mailto:orders@rapiditoproduce.com">orders@rapiditoproduce.com</a></li>
+          <li><a href="contact.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rapidito Produce. Rio Grande Valley, TX.</p>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

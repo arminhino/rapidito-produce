@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — Rapidito Produce</title>
+<meta name="description" content="What Rapidito Produce delivers: fresh vegetables, fruit, herbs, and wholesale cases across the Rio Grande Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .page-hero{padding:170px 0 60px}
+  .page-hero h1{font-size:clamp(36px,5vw,58px);max-width:14ch}
+  .page-hero p{font-size:17px;max-width:52ch;margin-top:18px}
+
+  section{padding:70px 0}
+  .cat-bento{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+  .cat-card{position:relative;border-radius:26px;overflow:hidden;display:flex;align-items:flex-end;min-height:260px;box-shadow:var(--shadow-tight)}
+  .cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+  .cat-card:hover img{transform:scale(1.06)}
+  .cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,51,31,0.05) 40%,rgba(24,20,13,0.86))}
+  .cat-body{position:relative;padding:26px;color:var(--cream)}
+  .cat-body span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .cat-body h3{color:var(--cream);font-size:23px;margin:6px 0 6px}
+  .cat-body p{color:rgba(251,246,236,.78);font-size:13.5px}
+  .c1{grid-column:span 4;grid-row:span 2;min-height:520px}
+  .c1 .cat-body h3{font-size:32px}
+  .c2{grid-column:span 2}
+  .c3{grid-column:span 2}
+  .c4{grid-column:span 3}
+  .c5{grid-column:span 3}
+
+  .wholesale{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--forest);border-radius:36px;padding:64px;margin-top:20px}
+  .wholesale h2, .wholesale p{color:var(--cream)}
+  .wholesale p{opacity:.78;margin:16px 0 28px;max-width:44ch}
+  .wholesale img{border-radius:22px;aspect-ratio:1/1;object-fit:cover}
+
+  .note-row{display:flex;gap:20px;flex-wrap:wrap;margin-top:50px}
+  .note{flex:1;min-width:220px;border-top:1px solid var(--line);padding-top:18px}
+  .note strong{font-family:"Fraunces",serif;font-size:18px;display:block;margin-bottom:6px}
+  .note p{font-size:14px}
+
+  @media(max-width:860px){
+    .cat-bento{grid-template-columns:1fr 1fr}
+    .c1,.c2,.c3,.c4,.c5{grid-column:span 2}
+    .c1{min-height:340px}
+    .wholesale{grid-template-columns:1fr;padding:36px 24px;text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="strip">Order by noon for <strong>same-day delivery</strong> across the Rio Grande Valley</div>
+<div class="nav-wrap">
+  <nav>
+    <a href="index.html" class="brand"><span class="brand-mark">R</span>Rapidito Produce</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get Pricing</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </nav>
+</div>
+
+<header class="page-hero container">
+  <div class="eyebrow reveal">What We Carry</div>
+  <h1 class="reveal">Produce sorted by what your kitchen actually orders.</h1>
+  <p class="reveal">Availability shifts with the season — this is the everyday lineup. Ask about anything not listed; if a Valley grower has it, we can usually get it.</p>
+</header>
+
+<section class="container">
+  <div class="cat-bento">
+    <div class="c1 reveal"><a href="contact.html" style="display:contents"><div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=1200&q=80&auto=format" alt="Fresh vine tomatoes and peppers">
+      <div class="cat-body"><span>Most Ordered</span><h3>Tomatoes, Onions &amp; Chiles</h3><p>Roma, vine, serrano, jalapeño, white and yellow onion — the taquería staples, in case-lot or split quantities.</p></div>
+    </div></a></div>
+
+    <div class="c2 reveal"><a href="contact.html" style="display:contents"><div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&q=80&auto=format" alt="Leafy greens">
+      <div class="cat-body"><span>Greens</span><h3>Leafy &amp; Lettuce</h3><p>Romaine, iceberg, spinach, cabbage.</p></div>
+    </div></a></div>
+
+    <div class="c3 reveal"><a href="contact.html" style="display:contents"><div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=800&q=80&auto=format" alt="Fresh oranges and citrus fruit">
+      <div class="cat-body"><span>Fruit</span><h3>Citrus &amp; Seasonal Fruit</h3><p>Limes, oranges, mango in season.</p></div>
+    </div></a></div>
+
+    <div class="c4 reveal"><a href="contact.html" style="display:contents"><div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1535189487909-a262ad10c165?w=900&q=80&auto=format" alt="Bunches of fresh cilantro">
+      <div class="cat-body"><span>Herbs</span><h3>Cilantro, Epazote &amp; Herbs</h3><p>Cut fresh, delivered the same day it's picked.</p></div>
+    </div></a></div>
+
+    <div class="c5 reveal"><a href="contact.html" style="display:contents"><div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=900&q=80&auto=format" alt="Fresh potatoes">
+      <div class="cat-body"><span>Roots</span><h3>Potatoes, Carrots &amp; Roots</h3><p>Bulk or bagged, red or russet.</p></div>
+    </div></a></div>
+  </div>
+
+  <div class="note-row">
+    <div class="note reveal"><strong>Case or split</strong><p>Order by the case for high-volume items, or split quantities on lower-turnover produce — no minimum on standing accounts.</p></div>
+    <div class="note reveal"><strong>Seasonal swaps</strong><p>Mango, tomatillo, and squash rotate in and out with the season. Your rep will flag substitutions before delivery, not after.</p></div>
+    <div class="note reveal"><strong>Quality checked twice</strong><p>Once when we source it, once before it leaves our dock. Anything under spec doesn't go on the truck.</p></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="wholesale reveal">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Wholesale Accounts</div>
+      <h2 style="font-size:clamp(24px,3vw,34px)">Running a grocer or multi-location kitchen?</h2>
+      <p>Standing accounts get a locked weekly price sheet, a dedicated delivery day, and first call on limited seasonal stock.</p>
+      <a href="contact.html" class="btn btn-primary">Set Up a Wholesale Account <span class="btn-icon">→</span></a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1506484381205-f7945653044d?w=800&q=80&auto=format" alt="Wholesale produce crates stacked for delivery">
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">R</span>Rapidito Produce</a>
+        <p>Fresh produce sourced and delivered across the Rio Grande Valley, same day.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Coverage</h4>
+        <ul>
+          <li><a href="about.html">McAllen &amp; Edinburg</a></li>
+          <li><a href="about.html">Mission &amp; Pharr</a></li>
+          <li><a href="about.html">Brownsville &amp; Harlingen</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:9565550123">(956) 555-0123</a></li>
+          <li><a href="mailto:orders@rapiditoproduce.com">orders@rapiditoproduce.com</a></li>
+          <li><a href="contact.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Rapidito Produce. Rio Grande Valley, TX.</p>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
