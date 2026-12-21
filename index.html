@@ -28,37 +28,7 @@
   --edge:80px;
 }
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-/* Hide default cursor on desktop */
-@media(pointer:fine){
-  *{cursor:none!important}
-}
 body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden;overflow-x:clip;padding-top:76px}
-
-/* ═══ CUSTOM CURSOR ═══ */
-#cursor-dot{
-  position:fixed;left:0;top:0;width:8px;height:8px;
-  background:var(--accent);border-radius:50%;
-  pointer-events:none;z-index:99999;
-  transform:translate(-50%,-50%);
-  transition:transform .08s ease,background .2s;
-  mix-blend-mode:normal;
-}
-#cursor-ring{
-  position:fixed;left:0;top:0;width:40px;height:40px;
-  border:2px solid var(--accent);border-radius:50%;
-  pointer-events:none;z-index:99998;
-  transform:translate(-50%,-50%);
-  transition:width .3s ease,height .3s ease,border-color .3s,opacity .3s;
-  opacity:0.7;
-}
-#cursor-ring.hovering{
-  width:60px;height:60px;
-  border-color:var(--accent2);
-  background:rgba(168,199,55,0.08);
-  opacity:1;
-}
-#cursor-dot.clicking{transform:translate(-50%,-50%) scale(0.5)}
-#cursor-ring.clicking{width:30px;height:30px}
 
 /* ═══ TICKER BAR ═══ */
 .ticker-wrap{
@@ -336,7 +306,6 @@ footer{background:var(--dark);padding:72px var(--edge) 40px}
   .nav-links{gap:22px}
 }
 @media(max-width:900px){
-  #cursor-dot,#cursor-ring{display:none}
   :root{--edge:24px}
   .nav-links{display:none}
   .nav-logo img{height:48px}
@@ -361,10 +330,6 @@ footer{background:var(--dark);padding:72px var(--edge) 40px}
 </style>
 </head>
 <body>
-
-<!-- CUSTOM CURSOR -->
-<div id="cursor-dot"></div>
-<div id="cursor-ring"></div>
 
 <!-- TICKER BAR -->
 <div class="ticker-wrap">
@@ -540,33 +505,6 @@ footer{background:var(--dark);padding:72px var(--edge) 40px}
 </footer>
 
 <script>
-// ── CUSTOM CURSOR ──
-const dot  = document.getElementById("cursor-dot");
-const ring = document.getElementById("cursor-ring");
-let mx=0,my=0,rx=0,ry=0;
-
-document.addEventListener("mousemove", e=>{
-  mx=e.clientX; my=e.clientY;
-  dot.style.translate = mx+"px "+my+"px";
-});
-
-(function animRing(){
-  rx += (mx-rx)*0.10;
-  ry += (my-ry)*0.10;
-  ring.style.translate = rx+"px "+ry+"px";
-  requestAnimationFrame(animRing);
-})();
-
-// Hover state on interactive elements
-document.querySelectorAll("a,button,.card,.btn-nav,.btn-primary,.btn-secondary,.btn-call,.btn-white,.area-link").forEach(el=>{
-  el.addEventListener("mouseenter",()=>{ring.classList.add("hovering"); dot.style.transform="translate(-50%,-50%) scale(1.5)"});
-  el.addEventListener("mouseleave",()=>{ring.classList.remove("hovering"); dot.style.transform="translate(-50%,-50%) scale(1)"});
-});
-
-// Click burst
-document.addEventListener("mousedown",()=>{ dot.classList.add("clicking"); ring.classList.add("clicking"); });
-document.addEventListener("mouseup",()=>  { dot.classList.remove("clicking"); ring.classList.remove("clicking"); });
-
 // ── SCROLL REVEAL ──
 const obs = new IntersectionObserver(entries=>{
   entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add("visible"); });
