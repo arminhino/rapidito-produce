@@ -1,19 +1,12 @@
 # Rapidito Produce
 
-Marketing site for Rapidito Produce — fresh produce delivered same day.
+Static site plus one function. Pushing to `main` deploys to Vercel.
 
-## Structure
+- `index.html`, `404.html`, `assets/`: the site
+- `api/quote.js`: emails quote requests through Resend
 
-Single-page static site: `index.html` (all CSS/JS inline, a few images embedded as base64, one hero image loaded from Unsplash).
+## Turn on direct quote emails
+1. Create a Resend account with rapidito.produce@gmail.com.
+2. Add the key in Vercel as `RESEND_API_KEY` (Settings > Environment Variables), then redeploy.
 
-## Local preview
-
-Just open `index.html` in a browser, or serve it locally:
-
-```
-npx serve .
-```
-
-## Deploy
-
-Connected to Vercel. Pushing to `main` triggers an automatic deploy.
+Until the key is set, the form opens the visitor's email app with the request filled in.
